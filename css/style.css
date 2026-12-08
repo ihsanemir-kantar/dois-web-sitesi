@@ -1,0 +1,74 @@
+/* 2. hafta: ortak tasarım ve ana sayfa. Harici kütüphane kullanılmaz. */
+:root { --red:#e30010; --dark:#211b1b; --cream:#fff8ee; --yellow:#ffce36; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--dark); background:#fff; line-height:1.6; }
+a { color:inherit; text-decoration:none; }
+a:focus-visible { outline:3px solid var(--yellow); outline-offset:5px; }
+img { max-width:100%; height:auto; }
+.container { width:min(1180px,90%); margin-inline:auto; }
+.skip-link { position:absolute; top:-80px; left:20px; z-index:20; padding:12px; background:white; color:#111; }
+.skip-link:focus { top:10px; }
+/* Referanstaki kırmızı zemin ve beyaz gezinme */
+.site-header { background:#ae0010; color:white; }
+.header-inner { min-height:116px; display:flex; justify-content:space-between; align-items:center; gap:24px; }
+.logo { display:inline-flex; flex-shrink:0; }
+.logo img { width:77px; height:90px; object-fit:contain; }
+nav { display:flex; gap:34px; flex-wrap:wrap; align-items:center; }
+nav a { padding:12px 0; font-size:15px; font-weight:700; border-bottom:2px solid transparent; }
+nav a:hover, nav a[aria-current="page"] { border-color:white; }
+/* Ana görsel alanı: kaydırıcı yerine ders kapsamına uygun sabit yerleşim */
+.hero { background:#bd0016 url('../images/hero-bg.webp') center/cover; color:white; overflow:hidden; }
+.hero-grid { display:grid; grid-template-columns:1fr 1fr; min-height:650px; align-items:center; gap:24px; }
+.hero-copy { padding:55px 0 75px; z-index:1; }
+.eyebrow { font-size:12px; font-weight:800; letter-spacing:3px; }
+h1 { font-size:clamp(56px,7vw,100px); line-height:1.04; letter-spacing:-4px; margin:22px 0; font-weight:900; }
+h1 span { color:var(--yellow); }
+.intro { font-size:20px; line-height:1.7; margin:26px 0 32px; }
+.button { display:inline-flex; gap:30px; align-items:center; background:#fff; color:#b6000d; padding:16px 28px; border-radius:30px; font-size:13px; font-weight:800; letter-spacing:1px; }
+.button:hover { background:var(--yellow); color:#551017; }
+.product-scene { position:relative; height:620px; }
+.product-halo { position:absolute; width:440px; height:440px; max-width:90%; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.13); border-radius:50%; top:100px; left:5%; }
+.hero-product { position:absolute; height:570px; width:auto; left:19%; top:20px; transform:rotate(17deg); filter:drop-shadow(20px 20px 22px #58000b66); z-index:2; }
+.hero-fries { position:absolute; width:210px; right:-5px; bottom:18px; transform:rotate(-12deg); z-index:3; }
+.hero-doodle { position:absolute; width:95px; top:40px; right:4px; transform:rotate(12deg); opacity:.85; }
+.product-note { position:absolute; left:0; bottom:70px; font-size:14px; line-height:1.4; transform:rotate(-8deg); z-index:4; }
+.flavor-strip { background:var(--cream); color:#ad0010; padding:24px 0; }
+.flavor-strip .container { display:flex; justify-content:space-around; gap:18px; font-size:14px; font-weight:800; letter-spacing:2px; }
+/* Ana sayfa bağlantı kartları */
+.discover { padding-block:65px 80px; }
+.section-heading { text-align:center; }
+.section-heading .eyebrow { color:var(--red); }
+h2 { font-size:clamp(28px,3.4vw,42px); line-height:1.2; margin:14px 0 40px; letter-spacing:-1px; }
+.card-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+.info-card { border:1px solid #efdfdc; border-top:4px solid var(--red); padding:30px; display:flex; flex-direction:column; border-radius:6px; background:#fff; }
+.card-number { font-size:11px; color:#b1000c; font-weight:bold; letter-spacing:2px; }
+h3 { font-size:25px; line-height:1.3; margin:24px 0 8px; }
+.info-card p { color:#635b5b; font-size:15px; margin-bottom:30px; }
+.info-card a { display:flex; justify-content:space-between; margin-top:auto; color:#ba0010; font-size:14px; font-weight:bold; }
+.info-card a:hover { text-decoration:underline; }
+.site-footer { background:#211919; color:white; padding:32px 0; }
+.footer-inner { display:flex; justify-content:space-between; align-items:center; gap:20px; }
+.footer-inner p,.footer-inner>a:last-child { font-size:13px; }
+.placeholder { min-height:65vh; padding-block:70px; }
+.placeholder h1 { font-size:clamp(40px,6vw,70px); }
+.placeholder .button { background:var(--red); color:white; margin-top:24px; }
+/* Temel dar ekran düzeni; kapsamlı mobil çalışma 5. hafta */
+@media(max-width:760px) {
+ .header-inner { flex-direction:column; padding:14px 0 20px; gap:8px; }
+ .logo img { width:60px; height:70px; }
+ nav { justify-content:center; gap:10px 20px; }
+ nav a { font-size:13px; padding:5px 0; }
+ .hero-grid { grid-template-columns:1fr; gap:0; }
+ .hero-copy { padding:40px 0 0; text-align:center; }
+ h1 { letter-spacing:-2px; }
+ .intro { font-size:17px; }
+ .product-scene { height:470px; width:min(100%,420px); margin:auto; }
+ .hero-product { height:420px; left:22%; top:20px; }
+ .hero-fries { width:150px; right:4px; bottom:12px; }
+ .hero-doodle { width:65px; right:2px; }
+ .product-halo { height:300px; width:300px; top:70px; }
+ .product-note { font-size:12px; bottom:55px; }
+ .flavor-strip .container { flex-wrap:wrap; font-size:10px; letter-spacing:1px; }
+ .card-grid { grid-template-columns:1fr; }
+ .footer-inner { flex-direction:column; text-align:center; }
+}
