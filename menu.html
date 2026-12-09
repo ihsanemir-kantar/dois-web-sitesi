@@ -6,6 +6,7 @@
   <meta name="description" content="DOIS tavuk döner tanıtım sitesi. İşletmemizi ve menümüzü keşfedin.">
   <title>Menü | DOIS</title>
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#icerik">İçeriğe geç</a>
@@ -15,7 +16,15 @@
       <nav aria-label="Ana gezinme"><a href="index.html">Ana Sayfa</a><a href="menu.html" aria-current="page">Menü</a><a href="hakkimizda.html">Hakkımızda</a><a href="galeri.html">Galeri</a><a href="iletisim.html">İletişim</a></nav>
     </div>
   </header>
-  <main id="icerik"><section class="container placeholder"><p class="eyebrow">DOIS · MENÜ</p><h1>Menü</h1><p>Bu sayfanın içeriği sonraki haftalarda hazırlanacaktır.</p><a class="button" href="index.html">Ana sayfaya dön <span aria-hidden="true">↗</span></a></section></main>
+  <main id="icerik">
+    <section class="page-banner"><div class="container"><p class="eyebrow">DOIS · MENÜ</p><h1>Lezzetini <span>seç.</span></h1><p>Dürümden yan lezzetlere, menüyü keşfet.</p></div></section>
+    <section class="container menu-section" aria-labelledby="menu-title">
+      <div class="menu-heading"><div><p class="eyebrow">ÜRÜNLERİMİZ</p><h2 id="menu-title">Menüde neler var?</h2></div><p id="urun-sayisi" role="status"></p></div>
+      <p class="menu-note">Ders projesi için örnek menü hazırlanmıştır. Ürün seçenekleri ve fiyatlar temsilidir; sipariş alınmaz.</p>
+      <div id="urun-listesi" class="menu-grid"></div>
+      <noscript><p>Ürünleri görmek için tarayıcınızda JavaScript'i etkinleştirin.</p></noscript>
+    </section>
+  </main>
   <footer class="site-footer">
     <div class="container footer-inner">
       <a class="logo" href="index.html"><img src="images/logo.png" alt="DOIS" width="86" height="100"></a>

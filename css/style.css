@@ -122,3 +122,21 @@ h3 { font-size:25px; line-height:1.3; margin:24px 0 8px; }
  .gallery-callout { padding:26px; gap:24px; }
 }
 @media(prefers-reduced-motion:reduce) { .gallery-image img { transition:none; } }
+
+/* 4. hafta: JavaScript ile oluşturulan menü kartları */
+.menu-section { padding-block:64px 80px; }
+.menu-heading { display:flex; justify-content:space-between; align-items:center; gap:24px; }
+.menu-heading h2 { margin-bottom:20px; }
+.menu-heading .eyebrow { color:#b00010; }
+#urun-sayisi { flex-shrink:0; color:#b00010; font-weight:bold; }
+.menu-note { background:var(--cream); border-left:4px solid #b00010; padding:16px 20px; margin:12px 0 32px; font-size:14px; }
+.menu-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; }
+.menu-card { overflow:hidden; border:1px solid #efdfdc; border-radius:8px; display:flex; flex-direction:column; }
+.menu-card-image { background:var(--cream); height:280px; display:flex; align-items:center; justify-content:center; padding:24px; }
+.menu-card-image img { max-height:100%; max-width:90%; object-fit:contain; filter:drop-shadow(8px 10px 10px #211b1b22); }
+.menu-card-body { padding:26px; flex:1; display:flex; flex-direction:column; align-items:flex-start; }
+.menu-category { color:#b00010; font-size:11px; font-weight:bold; letter-spacing:2px; text-transform:uppercase; }
+.menu-card h3 { margin:12px 0; }
+.menu-card p { color:#635b5b; margin:0 0 24px; }
+.menu-price { color:#b00010; font-size:26px; margin-top:auto; }
+@media(max-width:760px) { .menu-grid { grid-template-columns:1fr; } .menu-section { padding-block:36px 48px; } .menu-heading { align-items:flex-start; } }

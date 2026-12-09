@@ -120,3 +120,11 @@ Logo ve ürün görselleri https://dois.com.tr/ sitesinin wp-content/uploads diz
 index.html dosyasını açın. Hakkımızda ve Galeri bağlantılarını, görselleri büyütüp geri dönmeyi ve pencereyi daraltınca sütunların değişmesini kontrol edin. Tab tuşuyla bağlantılar arasında gezinmeyi deneyin. Bu hafta da sunucu veya paket kurulumu gerekmez.
 
 Video akışı: [docs/hafta03_video.md](docs/hafta03_video.md).
+
+## 4. Hafta Çalışmaları
+
+Menü sayfası tamamlandı. js/main.js içinde nesnelerden oluşan ürün dizisi tanımlandı; ad, kategori, açıklama, sayısal fiyat ve yerel görsel yolu tutulur. createElement, textContent ve append ile DOM üzerinde kartlar üretilir. Liste tekrar çizilirse önceki kartlar temizlenir; boş liste için mesaj bulunur. Fiyatlar Intl.NumberFormat ile TL biçiminde gösterilir. Ürün ve fiyatlar ders için örnektir, resmi menü değildir. Görseller önceki haftaların images klasöründen kullanılır.
+
+menu.html dosyasını tarayıcıda açarak dört kartı, açıklama ve fiyatlarını kontrol edin. Ek paket veya sunucu gerekmez. Kategori filtreleme 5. haftadadır; bu hafta filtre, yönetici veya veri saklama eklenmemiştir. Dükkân fotoğrafları kullanıcı tercihiyle sonraya bırakılmıştır.
+
+Video ve ilk gösterim hazırlığı: docs/hafta04_video.md.
