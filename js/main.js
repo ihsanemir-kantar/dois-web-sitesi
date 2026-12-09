@@ -57,4 +57,31 @@ function urunleriListele(liste) {
   if (sayac) sayac.textContent = `${liste.length} ürün`;
 }
 
+// Kategori düğmeleri ürün listesinden üretilir.
+function kategoriFiltreleriniHazirla() {
+  const alan = document.querySelector("#kategori-filtreleri");
+  if (!alan) return;
+  alan.replaceChildren();
+  const kategoriler = ["Tümü", ...new Set(urunler.map((urun) => urun.kategori))];
+  kategoriler.forEach((kategori) => {
+    const dugme = document.createElement("button");
+    dugme.type = "button";
+    dugme.className = "category-button";
+    dugme.textContent = kategori;
+    dugme.setAttribute("aria-pressed", String(kategori === "Tümü"));
+    dugme.setAttribute("aria-controls", "urun-listesi");
+    dugme.addEventListener("click", () => {
+      alan.querySelectorAll("button").forEach((buton) => {
+        buton.setAttribute("aria-pressed", String(buton === dugme));
+      });
+      const sonuc = kategori === "Tümü"
+        ? urunler
+        : urunler.filter((urun) => urun.kategori === kategori);
+      urunleriListele(sonuc);
+    });
+    alan.append(dugme);
+  });
+}
+
+kategoriFiltreleriniHazirla();
 urunleriListele(urunler);

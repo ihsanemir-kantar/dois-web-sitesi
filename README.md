@@ -119,7 +119,6 @@ Logo ve ürün görselleri https://dois.com.tr/ sitesinin wp-content/uploads diz
 
 index.html dosyasını açın. Hakkımızda ve Galeri bağlantılarını, görselleri büyütüp geri dönmeyi ve pencereyi daraltınca sütunların değişmesini kontrol edin. Tab tuşuyla bağlantılar arasında gezinmeyi deneyin. Bu hafta da sunucu veya paket kurulumu gerekmez.
 
-Video akışı: [docs/hafta03_video.md](docs/hafta03_video.md).
 
 ## 4. Hafta Çalışmaları
 
@@ -127,4 +126,13 @@ Menü sayfası tamamlandı. js/main.js içinde nesnelerden oluşan ürün dizisi
 
 menu.html dosyasını tarayıcıda açarak dört kartı, açıklama ve fiyatlarını kontrol edin. Ek paket veya sunucu gerekmez. Kategori filtreleme 5. haftadadır; bu hafta filtre, yönetici veya veri saklama eklenmemiştir. Dükkân fotoğrafları kullanıcı tercihiyle sonraya bırakılmıştır.
 
-Video ve ilk gösterim hazırlığı: docs/hafta04_video.md.
+
+## 5. Hafta Çalışmaları
+
+- Tümü, Dürümler ve Yan Lezzetler düğmeleri ürün kategorilerinden oluşturulur.
+- Tıklama olayında Array.filter ile uygun ürünler seçilir, kartlar ve ürün sayısı yeniden gösterilir.
+- Aktif kategori aria-pressed ile belirtilir. Düğmeler klavyeyle kullanılabilir; odak görünürdür.
+- Tablet ve dar telefon ekranları için ana sayfa, Hakkımızda, Galeri ve Menü düzenleri iyileştirildi. İletişim sayfasının mevcut iskeleti ortak mobil menüyü kullanır; içeriği 9. haftadadır.
+- Test: Tümü 4, Dürümler 2, Yan Lezzetler 2 ürün göstermeli; tekrar Tümü seçilince 4 kart dönmeli. Yenilemede Tümü seçilir.
+- Manuel ekran kontrolü: 320, 375, 768 ve 1280 piksel genişlikte gezinme, görseller ve kartlar kontrol edilmelidir.
+- Yönetici girişi 6. haftada geliştirilecektir.
