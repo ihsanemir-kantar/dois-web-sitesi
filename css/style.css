@@ -72,3 +72,53 @@ h3 { font-size:25px; line-height:1.3; margin:24px 0 8px; }
  .card-grid { grid-template-columns:1fr; }
  .footer-inner { flex-direction:column; text-align:center; }
 }
+
+/* 3. hafta: Hakkımızda ve Galeri. Ana sayfadan bağımsız sınıflar. */
+.page-banner { background:#bd0016 url('../images/hero-bg.webp') center/cover; color:white; padding:58px 0 64px; }
+.page-banner h1 { font-size:clamp(48px,7vw,88px); }
+.page-banner p:last-child { font-size:18px; max-width:540px; }
+.about-layout { display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:center; padding-block:80px; }
+.about-art { min-height:490px; border-radius:8px; position:relative; overflow:hidden; background:var(--cream); display:flex; align-items:center; justify-content:center; }
+.about-art img { height:440px; width:auto; transform:rotate(15deg); position:relative; z-index:1; filter:drop-shadow(12px 14px 12px #211b1b22); }
+.about-art span { position:absolute; left:24px; bottom:24px; color:#b00010; font-size:32px; line-height:1; font-weight:900; }
+.about-copy .eyebrow,.gallery-heading .eyebrow { color:#b00010; }
+.about-copy h2 { margin-bottom:24px; }
+.about-copy p:not(.eyebrow) { color:#635b5b; }
+.button-red { background:#b6000d; color:white; margin-top:20px; }
+.about-details { background:var(--cream); padding-block:64px 80px; }
+.gallery-section { padding-block:64px 80px; }
+.gallery-heading { display:flex; align-items:center; justify-content:space-between; gap:30px; }
+.gallery-heading h2 { margin-bottom:30px; }
+.gallery-heading>p { max-width:290px; color:#635b5b; font-size:14px; }
+.gallery-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; }
+.gallery-card { margin:0; overflow:hidden; border:1px solid #efdfdc; border-radius:8px; background:white; }
+.gallery-wide { grid-column:1/-1; }
+.gallery-image { display:flex; align-items:center; justify-content:center; height:350px; overflow:hidden; background:var(--cream); }
+.gallery-image img { display:block; max-height:85%; max-width:85%; width:auto; object-fit:contain; transition:transform .2s ease; }
+.gallery-image:hover img { transform:scale(1.04); }
+.gallery-image:focus-visible { outline:4px solid #b00010; outline-offset:-6px; }
+.gallery-wrap { background:#bd0016 url('../images/hero-bg.webp') center/cover; }
+.gallery-spread { height:300px; }
+.gallery-spread img { width:92%; max-width:92%; }
+.gallery-card figcaption { padding:22px 26px; }
+.gallery-card figcaption span { color:#b00010; font-size:11px; font-weight:bold; letter-spacing:2px; }
+.gallery-card h3 { margin:8px 0; }
+.gallery-card p { margin:0; color:#635b5b; font-size:14px; }
+.gallery-callout { margin-top:56px; padding:36px; background:#ae0010; color:white; border-radius:8px; display:flex; justify-content:space-between; align-items:center; gap:24px; }
+.gallery-callout h2 { font-size:28px; margin:12px 0 0; }
+.gallery-callout .button { flex-shrink:0; }
+@media(max-width:760px) {
+ .page-banner { padding-block:36px 42px; }
+ .about-layout { grid-template-columns:1fr; gap:32px; padding-block:40px; }
+ .about-art { min-height:360px; }
+ .about-art img { height:330px; }
+ .about-art span { font-size:24px; }
+ .gallery-heading,.gallery-callout { flex-direction:column; align-items:flex-start; gap:8px; }
+ .gallery-heading h2 { margin-bottom:12px; }
+ .gallery-heading>p { margin-bottom:24px; max-width:none; }
+ .gallery-grid { grid-template-columns:1fr; }
+ .gallery-wide { grid-column:auto; }
+ .gallery-spread { height:190px; }
+ .gallery-callout { padding:26px; gap:24px; }
+}
+@media(prefers-reduced-motion:reduce) { .gallery-image img { transition:none; } }

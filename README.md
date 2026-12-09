@@ -104,3 +104,19 @@ Logo ve ürün görselleri https://dois.com.tr/ sitesinin wp-content/uploads diz
 - tavuk.png: 2024/09/dois-tavuk-2.png
 - patates.png: 2024/09/patat.png
 - urunler.png: 2024/09/yemekler.png
+
+## 3. Hafta Çalışmaları
+
+- Hakkımızda sayfasına tanıtım metni, ürün görseli ve üç bilgi kartı eklendi.
+- Galeri sayfası yerel ürün görselleri ve açıklamalarıyla oluşturuldu.
+- Galeride görsellere tıklanınca büyük dosya açılır; tarayıcının geri düğmesiyle dönülür.
+- Grid ve Flexbox ile yerleşim; dar ekranda tek sütun düzeni oluşturuldu.
+- Alt metinler, anlamlı başlıklar, figure/figcaption ve klavye odağı kullanıldı.
+- Mevcut DOIS görselleri yeniden kullanıldı. İşletme/şube fotoğrafı eklenmedi.
+- Ana sayfa ve diğer haftaların işlev kapsamı korunmuştur.
+
+### Kontrol
+
+index.html dosyasını açın. Hakkımızda ve Galeri bağlantılarını, görselleri büyütüp geri dönmeyi ve pencereyi daraltınca sütunların değişmesini kontrol edin. Tab tuşuyla bağlantılar arasında gezinmeyi deneyin. Bu hafta da sunucu veya paket kurulumu gerekmez.
+
+Video akışı: [docs/hafta03_video.md](docs/hafta03_video.md).
